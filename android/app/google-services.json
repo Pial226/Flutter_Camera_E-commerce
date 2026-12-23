@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "762614790266",
+    "project_id": "lens-bazar",
+    "storage_bucket": "lens-bazar.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:762614790266:android:956dfed254e5b429aee3c3",
+        "android_client_info": {
+          "package_name": "com.example.labproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtlZ7XGexLNYL1PRmzUDOM0ZE11n4IeWo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
